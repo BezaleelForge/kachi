@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kachi Emmanuel Ministries | Ministering through Creativity for the Kingdom</title>
+
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://www.google-analytics.com">
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://www.youtube.com">
+    <link rel="preconnect" href="https://www.facebook.com">
+    <link rel="preconnect" href="https://www.instagram.com">
+    <link rel="preconnect" href="https://www.tiktok.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="navbar-animations.css">
+    <link rel="stylesheet" href="devotional-popup.css">
+    <link rel="stylesheet" href="shared.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-fade-up {
+            animation: fadeUp 1s ease-out forwards;
+            opacity: 0;
+        }
+
+        .delay-100 { animation-delay: 0.2s; }
+        .delay-200 { animation-delay: 0.4s; }
+        .delay-300 { animation-delay: 0.6s; }
+
+        .text-gradient-gold {
+            background: linear-gradient(to right, #FDB931, #F9D976, #FDB931);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% auto;
+            animation: shine 5s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Barista Cafe Style Navigation -->
+    <div class="km-navbar-wrapper">
+        <nav class="km-navbar" id="header">
+            <div class="container km-container">
+                <!-- Brand/Logo -->
+                <a href="index.html" class="km-brand">
+                    <span>Kachi Emmanuel Ministries</span>
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <div class="km-nav" id="navMenu">
+                    <a href="#home" class="active">Home</a>
+                    <a href="#about">About</a>
+                    <a href="ministry.html">Ministry</a>
+                    <!-- CTA Button -->
+                    <div class="km-cta">
+                        <a href="partner.html" class="km-btn">Partner With Us</a>
+                    </div>
+                </div>
+
+                <!-- Mobile Hamburger Toggle -->
+                <button class="km-toggler" id="navToggler" aria-label="Toggle navigation" aria-expanded="false">
+                    <span class="km-bar"></span>
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="opacity-0 animate-fade-up uppercase tracking-[0.3em] text-xs md:text-sm text-purple-200 mb-6 font-semibold">
+                Welcome to Kachi Emmanuel Ministries
+            </div>
+
+            <h1 class="opacity-0 animate-fade-up delay-100 text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-6 font-['Cinzel']" style="color: white !important; margin-top: 60px;">
+                Ministering through <br class="hidden md:block" />
+                <span class="text-gradient-gold">Creativity</span> for the Kingdom
+            </h1>
+
+            <p class="opacity-0 animate-fade-up delay-200 text-lg md:text-xl text-gray-200 font-['Inter'] font-light leading-relaxed max-w-3xl mx-auto mb-10">
+                Spreading the Gospel through innovative media, powerful teachings, and transformative outreach programs that touch hearts and change lives.
+            </p>
+
+            <div class="hero-btns opacity-0 animate-fade-up delay-300 flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="ministry.html" class="group relative px-8 py-4 bg-white text-[#3b1143] font-bold rounded-full overflow-hidden shadow-[0_0_20px_rgba(255,255,255,0.3)] transition-all duration-300 hover:scale-105 hover:shadow-[0_0_30px_rgba(255,255,255,0.5)]">
+                    <span class="relative z-10 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        Watch Messages
+                    </span>
+                    <span class="absolute inset-0 bg-gray-100 transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300"></span>
+                </a>
+
+                <a href="partner.html" class="group px-8 py-4 bg-transparent border border-white/30 backdrop-blur-sm text-white font-semibold rounded-full transition-all duration-300 hover:bg-white/10 hover:border-white">
+                    Partner Now
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce text-white/50" style="z-index: 2;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+        </div>
+    </section>
+
+    <style>
+    .hero {
+      position: relative;
+      height: 100vh;
+      width: 100%;
+      background: url('https://images.unsplash.com/photo-1438232992991-995b7058bbb3?q=80&w=2673&auto=format&fit=crop') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin-top: 0;
+      padding-top: 80px;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        padding-top: 180px;
+      }
+    }
+
+    /* Dark overlay (linen effect using gradient + opacity) */
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(10, 10, 10, 0.6);
+      backdrop-filter: blur(2px);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      padding: 20px;
+    }
+    </style>
+
+    <!-- Video Section -->
+    <section class="video-container" style="margin-bottom: 0px;">
+        <video autoplay play muted loop controls>
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about" style="margin-top: 0;">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2><strong style="color: white;">About Kachi Emmanuel Ministries </strong></h2>
+            </div>
+            <div class="about-text reveal-right">
+                <h2 style="color: #ffde59">Transforming Lives Through Faith</h2>
+                <p>Kachi Emmanuel Ministries is dedicated to spreading the Gospel through creative expressions and innovative approaches. Founded on the principles of faith, hope, and love, our mission is to reach souls across generations with the transformative message of Jesus Christ.</p>
+                <p>Through multimedia productions, inspirational teachings, and community outreach, we strive to make a lasting impact in our world for the Kingdom of God.</p>
+                <a href="about.html" class="btn btn-primary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scrolling Logo Section -->
+    <section class="scrolling-logo-section">
+        <div class="logo-scroll">
+            <div class="logo-track">
+                <div class="logo-item">
+                    <img src="18.jpg" alt="Kachi Emmanuel Ministries Logo">
+                    <span>Kachi Emmanuel Ministries</span>
+                </div>
+                <div class="logo-item">
+                    <img src="18.jpg" alt="Kachi Emmanuel Ministries Logo">
+                    <span>Kachi Emmanuel Ministries</span>
+                </div>
+                <div class="logo-item">
+                    <img src="18.jpg" alt="Kachi Emmanuel Ministries Logo">
+                    <span>Kachi Emmanuel Ministries</span>
+                </div>
+                <div class="logo-item">
+                    <img src="18.jpg" alt="Kachi Emmanuel Ministries Logo">
+                    <span>Kachi Emmanuel Ministries</span>
+                </div>
+                <div class="logo-item">
+                    <img src="18.jpg" alt="Kachi Emmanuel Ministries Logo">
+                    <span>Kachi Emmanuel Ministries</span>
+                </div>
+                <div class="logo-item">
+                    <img src="18.jpg" alt="Kachi Emmanuel Ministries Logo">
+                    <span>Kachi Emmanuel Ministries</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+    .scrolling-logo-section {
+        position: relative;
+        z-index: 10;
+        background: var(--primary-purple, #3B1143);
+        padding: 30px 0;
+        overflow: hidden;
+        white-space: nowrap;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        width: 100%;
+    }
+
+    .logo-scroll {
+        width: 100%;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .logo-track {
+        display: inline-flex;
+        animation: scroll-right-to-left 20s linear infinite;
+        align-items: center;
+        gap: 80px;
+        padding-left: 100vw; /* Start off-screen */
+    }
+
+    .logo-item {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .logo-item img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid var(--gold, #d4af37);
+        display: block;
+    }
+
+    .logo-item span {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--gold, #d4af37);
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+    }
+
+    @keyframes scroll-right-to-left {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(-100%);
+        }
+    }
+
+    @media (max-width: 768px) {
+        .scrolling-logo-section {
+            padding: 20px 0;
+        }
+        
+        .logo-track {
+            gap: 50px;
+            animation-duration: 15s;
+        }
+        
+        .logo-item img {
+            width: 40px;
+            height: 40px;
+        }
+        
+        .logo-item span {
+            font-size: 0.9rem;
+        }
+    }
+    </style>
+
+    <!-- Featured Works -->
+    <section class="works" id="works">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2 style="color: white;">Ministries  Overview</h2>
+            </div>
+            <div class="works-grid stagger-fade-in">
+                <div class="work-card stagger-item lazy-reveal">
+
+                    <div class="work-img">
+                        <img src="20.jpg" alt="Teaching Series" loading="lazy">
+                    </div>
+                    <div class="work-content">
+                        <h2 style="color: #ffde59;">Belivers  perspective</h2>
+                        <p>Teaching the Word and helping young believers grow spiritually.</p>
+                        <p>Your friend in the school of spiritual growth.</p>
+                        <a href="ministry.html" class="btn btn-primary" style="margin-top: 1rem;">Learn More</a>
+                    </div>
+                </div>
+                <div class="work-card stagger-item lazy-reveal">
+
+                    <div class="work-img">
+                        <img src="18.jpg" alt="Outreach Program" loading="lazy">
+                    </div>
+                    <div class="work-content">
+                        <h2 style="color: #ffde59;">The Gospel Truth with Kachi</h2>
+                        <p>To help young believers overcome struggles, understand God's Word, and walk in spiritual maturity through relatable, Scripture-based content.</p>
+                        <p>Transforming communities through practical demonstrations of God's love and compassion.</p>
+                        <a href="ministry.html" class="btn btn-primary" style="margin-top: 1rem;">Learn More</a>
+                    </div>
+                </div>
+                <div class="work-card stagger-item lazy-reveal">
+
+                    <div class="work-img">
+                        <img src="18.jpg" alt="Worship Night" loading="lazy">
+                    </div>
+                    <div class="work-content">
+                        <h2 style="color: #ffde59;">Spirit and Stature</h2>
+                        <p>Fusing faith and fashion — inspiring believers to reflect excellence in both spiritual and physical appearance.</p>
+                        <p>To remind believers that while we grow spiritually, our outward excellence should mirror the inner beauty of the Spirit within</p>
+                        <a href="ministry.html" class="btn btn-primary" style="margin-top: 1rem;">Learn More</a>
+                    </div>
+                </div>
+                <div class="work-card stagger-item lazy-reveal">
+
+                    <div class="work-img">
+                        <img src="18.jpg" alt="Worship Night" loading="lazy">
+                    </div>
+                    <div class="work-content">
+                        <h2 style="color: #ffde59;">Outreaches and Evangelism</h2>
+                        <p>To reach young people where they are on campuses, in schools, and in communities </p>
+                        <p>Taking the message of Christ beyond digital spaces into schools, campuses, and communities.</p>
+                        <a href="ministry.html" class="btn btn-primary" style="margin-top: 1rem;">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2 style="color: white;">Ministry Gallery</h2>
+            </div>
+            <div class="gallery-grid stagger-slide-up">
+                <div class="gallery-item stagger-item lazy-reveal">
+
+                    <img src="17.jpg" alt="Ministry Event" loading="lazy">
+                </div>
+                <div class="gallery-item stagger-item lazy-reveal">
+
+                    <img src="12.jpg" alt="Bible Study" loading="lazy">
+                </div>
+                <div class="gallery-item stagger-item lazy-reveal">
+
+                    <img src="11.jpg" alt="Prayer Session" loading="lazy">
+                </div>
+                <div class="gallery-item stagger-item lazy-reveal">
+
+                    <img src="13.jpg" alt="Youth Program" loading="lazy">
+                </div>
+                <div class="gallery-item stagger-item lazy-reveal">
+
+                    <img src="10.jpg" alt="Youth Program" loading="lazy">
+                </div>
+                <div class="gallery-item stagger-item lazy-reveal">
+
+                    <img src="14.jpg" alt="Youth Program" loading="lazy">
+                </div>
+                <div class="gallery-item stagger-item lazy-reveal">
+
+                    <img src="21.jpg" alt="Youth Program" loading="lazy">
+                </div>
+                <div class="gallery-item stagger-item lazy-reveal">
+
+                    <img src="20.jpg" alt="Youth Program" loading="lazy">
+                </div>
+                <div>
+                    <img src="14.jpgo" alt="" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2 style="color: white;" >Impact Stories</h2>
+            </div>
+            <div class="testimonials-container">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial active zoom-in lazy-reveal">
+
+                        <div class="testimonial-img">
+                            <img src="33.jpg" alt="Sarah Johnson" loading="lazy">
+                        </div>
+                        <p>"Kachi Emmanuel Ministries completely transformed my understanding of God's word. The teachings are practical and life-changing. My faith has grown exponentially since I started following this ministry."</p>
+                        <h4 style="color: #ffde59;">Sarah Johnson</h4>
+                        <div class="testimonial-role">Business Owner</div>
+                    </div>
+                    <div class="testimonial zoom-in lazy-reveal">
+
+                        <div class="testimonial-img">
+                            <img src="21.jpg" alt="Michael Brown" loading="lazy">
+                        </div>
+                        <p>"The creative approach to ministry through media and arts has helped me connect with God in ways I never thought possible. Kachi's messages resonate deeply with my generation."</p>
+                        <h4 style="color: #ffde59;">Michael Brown</h4>
+                        <div class="testimonial-role">College Student</div>
+                    </div>
+                    <div class="testimonial zoom-in lazy-reveal">
+
+                        <div class="testimonial-img">
+                            <img src="14.jpg" alt="Grace Williams" loading="lazy">
+                        </div>
+                        <p>"I've been blessed tremendously through the outreach programs. The ministry's commitment to practical Christianity has restored my hope and faith in the Church's impact on society."</p>
+                        <h4 style="color: #ffde59;">Grace Williams</h4>
+                        <div class="testimonial-role">Community Leader</div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="testimonial-prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="testimonial-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter / Mailing List -->
+    <section class="newsletter" id="newsletter">
+        <div class="container">
+            <div class="newsletter-card section-transition lazy-reveal">
+
+                <div class="newsletter-content">
+                    <p class="newsletter-kicker">Stay Connected</p>
+                    <h2 class="newsletter-heading">Join the Mailing List</h2>
+                    <p class="newsletter-subtitle">Receive ministry updates, teaching resources, outreach reports, and exclusive content straight to your inbox.</p>
+
+                    <form class="newsletter-form" action="#" method="post">
+                        <div class="newsletter-input-wrapper">
+                            <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                            <button type="submit" class="newsletter-submit">Subscribe</button>
+                        </div>
+                        <p class="newsletter-privacy">We respect your privacy. You can unsubscribe at any time.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner Section -->
+    <section class="partner" id="partner">
+        <div class="container">
+            <div class="section-title reveal">
+                <p class="partner-kicker">Partner With Us</p>
+                <h2 class="partner-heading" style="color: #fff;">Become a Covenant Partner</h2>
+            </div>
+            <p class="partner-subtitle fade-in delay-300">Stand with Kachi Emmanuel Ministries in prayer, service, and giving as we take the Gospel to nations through teaching, media, and outreach.</p>
+
+            <div class="partner-options stagger-fade-in">
+                <div class="partner-option stagger-item lazy-reveal">
+
+                    <div class="partner-icon-circle">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="partner-card-title">Volunteer</h3>
+                    <p class="partner-card-subtitle">Serve with your gifts & time</p>
+                    <p class="partner-card-body">Join the volunteer team for events, media, administration, intercession, and campus outreaches.</p>
+                    <a href="partner.html" class="partner-card-btn">Serve With Us</a>
+                </div>
+
+                <div class="partner-option partner-option-highlight stagger-item lazy-reveal">
+
+                    <div class="partner-badge">Highlight</div>
+                    <div class="partner-icon-circle partner-icon-gold">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3 class="partner-card-title">One-Time Gift</h3>
+                    <p class="partner-card-subtitle">Sow a seed into the work</p>
+                    <p class="partner-card-body">Your one-time gift fuels media production, campus invasions, and support for mission projects.</p>
+                    <a href="partner.html" class="partner-card-btn partner-card-btn-gold">Give a Seed</a>
+                </div>
+
+                <div class="partner-option stagger-item">
+                    <div class="partner-icon-circle">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="partner-card-title">Monthly Partnership</h3>
+                    <p class="partner-card-subtitle">Consistent Kingdom support</p>
+                    <p class="partner-card-body">Commit to a monthly gift that helps sustain ongoing outreaches, discipleship platforms, and media missions.</p>
+                    <a href="partner.html" class="partner-card-btn">Start Monthly Partnership</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripture Banner Section -->
+    <section class="scripture-banner">
+        <div class="scripture-scroll">
+            <div class="scripture-text">
+                <span>For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life. - John 3:16</span>
+                <span class="separator">•</span>
+                <span>Jesus loves you</span>
+                <span class="separator">•</span>
+                <span>For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life. - John 3:16</span>
+                <span class="separator">•</span>
+                <span>Jesus loves you</span>
+                <span class="separator">•</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2 style="color: #fff;">Get In Touch</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-form reveal-left">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" style="color: #fff;">Your Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" style="color: #fff;">Email Address</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" style="color: #fff;">Your Message</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="--fa-style-family-brands: 'Font Awesome 6 Brands'; --fa-font-brands: normal 400 1em/1 'Font Awesome 6 Brands'; --fa-font-regular: normal 400 1em/1 'Font Awesome 6 Free'; --fa-style-family-classic: 'Font Awesome 6 Free'; --fa-font-solid: normal 900 1em/1 'Font Awesome 6 Free'; --primary-purple: #3B1143; --light-purple: #9d4edd; --dark-purple: #4a0072; --gold: #d4af37; --gold-hover: #b4975a; --white: #ffffff; --bg-dark: #0a0a0a; --light-gray: #1a1a1a; --text-dark: #333333; --text-light: rgba(255, 255, 255, 0.85); --shadow: 0 5px 15px rgba(59, 17, 67, 0.3); --transition: all 0.4s ease; --gray: #333; --black: #000; --kem-white: #ffffff; --kem-purple: #3B1143; --kem-gold: #d4af37; --kem-bg: rgba(10, 10, 10, 0.95); --kem-bg-soft: rgba(0, 0, 0, 0.35); --kem-radius-lg: 100px; --kem-radius-md: 20px; --kem-menu-size: 16px; --kem-btn-size: 16px; --kem-bold: 700; --animation-timing: cubic-bezier(0.4, 0, 0.2, 1); --animation-duration-slow: 1.2s; --animation-duration-medium: 0.8s; --animation-duration-fast: 0.5s; --slide-distance: 40px; --fade-start: 0; --fade-end: 1; font-family: 'Inter', 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; line-height: 1.6; -webkit-font-smoothing: antialiased; text-align: center; margin: 0; box-sizing: border-box; scroll-behavior: smooth; display: inline-flex; align-items: center; justify-content: center; padding: 10px 22px; border-radius: 999px; text-decoration: none; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; transition: all 0.25s ease; background: linear-gradient(135deg, var(--gold), #ffef9a); color: #000000; border: none; box-shadow: 0 12px 30px rgba(212, 175, 55, 0.6);">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info reveal-right">
+                    <h3 style="color: #fff;">Contact Information</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 style="color: white;">Email</h4>
+                                <p>info@kachiministry.org</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 style="color: white;">Phone</h4>
+                                <p>+234 813 766 5723</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                        </div>
+                    </div>
+                    <h3 style="color: #fff;">Follow Us</h3>
+                    <div class="social-links fade-in delay-800">
+                        <a style="color: #6a0dad;" target="_blank" href="https://www.facebook.com/share/1FgQffzLr6/?mibextid=wwXIfr" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a style="color: #6a0dad;" target="_blank" href="https://www.tiktok.com/@thebelieversperspective?_t=ZS-90d0KigCOSW&_r=1" class="social-link"><i class="fab fa-tiktok"></i></a>
+                        <a style="color: #6a0dad;" target="_blank" href="https://www.instagram.com/thebelieversperspective_?igsh=MTV0czVrMmRtZmpnNQ%3D%3D&utm_source=qr" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a style="color: #6a0dad;" target="_blank" href="https://youtube.com/@kachiemmanuelministries?si=6v0vK6vX9GMjh8D7" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content reveal">
+                <div class="footer-about">
+                    <div class="footer-logo">Kachi Emmanuel Ministries</div>
+
+                    <p class="footer-quote">"For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you, plans to give you hope and a future." - Jeremiah 29:11</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="ministry.html">Ministries </a></li>
+                        <li><a href="partner.html">Partner</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="devotionals.html">Devotionals</a></li>
+                        <li><a href="ministry.html">Events</a></li>
+                        <li><a href="#contact">Prayer Requests</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Kachi Emmanuel Ministries. All Rights Reserved.</p>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Donate Button -->
+    <a href='partner.html' class='donate-btn pulse'><i class='fas fa-heart'></i> Support Us</a>
+
+    <style>
+      .donate-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: linear-gradient(135deg, #6a0dad, #8a2be2);
+        color: #fff;
+        font-weight: 600;
+        font-family: 'Poppins', sans-serif;
+        text-decoration: none;
+        padding: 10px 20px;
+        border-radius: 30px;
+        box-shadow: 0 4px 15px rgba(106, 13, 173, 0.4);
+        transition: all 0.3s ease;
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+      }
+
+      .donate-btn:hover {
+        background: linear-gradient(135deg, #8a2be2, #6a0dad);
+        box-shadow: 0 6px 20px rgba(138, 43, 226, 0.5);
+        transform: translateY(-2px);
+      }
+
+      @media (max-width: 768px) {
+        .donate-btn {
+          padding: 8px 16px;
+          font-size: 12px;
+          right: 10px;
+          bottom: 10px;
+        }
+      }
+    </style>
+
+    <!-- Exit Intent Donation Popup -->
+    <div id="donationPopup" class="donation-popup">
+        <div class="popup-content zoom-in">
+            <span class="close-popup">&times;</span>
+            <h3>Before You Go...</h3>
+            <p style="color: black;">Would you consider supporting our ministry with a donation?</p>
+            <div class="popup-buttons">
+                <a href="partner.html" class="btn btn-popup">Donate Now</a>
+                <button class="btn btn-popup-secondary">Not Now</button>
+            </div>
+        </div>
+    </div>
+
+    <style>
+      .donation-popup {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.7);
+        z-index: 2000;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+      
+      .donation-popup.show {
+        opacity: 1;
+      }
+      
+      .popup-content {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        max-width: 400px;
+        text-align: center;
+        position: relative;
+        transform: translateY(20px);
+        transition: transform 0.3s ease;
+      }
+      
+      .donation-popup.show .popup-content {
+        transform: translateY(0);
+      }
+    </style>
+
+    <script>
+      let mouseY = 0;
+      
+      document.addEventListener('mousemove', function(e) {
+        mouseY = e.clientY;
+      });
+      
+      // Exit intent detection
+      document.addEventListener('mouseout', function(e) {
+        if (e.clientY < 50 && mouseY > 50) { // Moving towards top of window
+          // Check if popup was shown recently
+          if (!localStorage.getItem('popupShown') || 
+              (Date.now() - localStorage.getItem('popupShown')) > 86400000) { // 24 hours
+            showDonationPopup();
+            localStorage.setItem('popupShown', Date.now());
+          }
+        }
+      });
+      
+      // Close popup handlers
+      document.querySelector('.close-popup').addEventListener('click', hideDonationPopup);
+      document.querySelector('.btn-popup-secondary').addEventListener('click', hideDonationPopup);
+      
+      function showDonationPopup() {
+        const popup = document.getElementById('donationPopup');
+        popup.style.display = 'flex';
+        setTimeout(() => popup.classList.add('show'), 10);
+      }
+      
+      function hideDonationPopup() {
+        const popup = document.getElementById('donationPopup');
+        popup.classList.remove('show');
+        setTimeout(() => popup.style.display = 'none', 300);
+      }
+    </script>
+
+    <script>
+      // Barista Cafe Style Navigation Toggle
+      const navToggler = document.getElementById('navToggler');
+      const navMenu = document.getElementById('navMenu');
+      
+      if (navToggler && navMenu) {
+        navToggler.addEventListener('click', function(e) {
+          e.preventDefault();
+          e.stopPropagation();
+          const isExpanded = this.getAttribute('aria-expanded') === 'true';
+          this.setAttribute('aria-expanded', !isExpanded);
+          navMenu.classList.toggle('show');
+          console.log('Menu toggled, show class:', navMenu.classList.contains('show'));
+        });
+        
+        // Close menu when clicking a link
+        document.querySelectorAll('.km-nav a').forEach(link => {
+          link.addEventListener('click', () => {
+            navMenu.classList.remove('show');
+            navToggler.setAttribute('aria-expanded', 'false');
+          });
+        });
+        
+        // Active link highlighting
+        const navLinks = document.querySelectorAll('.km-nav a');
+        navLinks.forEach(link => {
+          link.addEventListener('click', function(e) {
+            navLinks.forEach(l => l.classList.remove('active'));
+            this.classList.add('active');
+          });
+        });
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', function(e) {
+          if (!navMenu.contains(e.target) && !navToggler.contains(e.target)) {
+            navMenu.classList.remove('show');
+            navToggler.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+      
+      // Smooth scroll
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        });
+      });
+    </script>
+
+    <script src="index.js"></script>
+    <script src="animations.js"></script>
+    
+    <!-- Devotional Notification -->
+    <div class="devotional-notification">
+        <div class="notification-content">
+            <span class="close-notification">&times;</span>
+            <h3>Today's Devotional</h3>
+            <p>Start your day with spiritual nourishment!</p>
+            <a href="devotionals.html" class="btn-notification">Read Now</a>
+        </div>
+    </div>
+
+    <!-- Video visibility play script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const video = document.getElementById('about-video');
+            if (video) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            video.play().catch(e => console.log('Auto-play prevented:', e));
+                        } else {
+                            video.pause();
+                        }
+                    });
+                }, {threshold: 0.5});
+                observer.observe(video);
+            }
+        });
+    </script>
+    
+    <!-- Devotional Side Popup -->
+    <div id="devotionalPopup" class="devotional-popup">
+        <div class="devotional-popup-content slide-in-right">
+            <span class="devotional-close" onclick="document.getElementById('devotionalPopup').style.display='none'">&times;</span>
+            <div class="devotional-popup-text" onclick="window.location.href='devotionals.html'">
+                <i class="fas fa-book-open"></i>
+                <span style="font-size:0.97rem;">Todays Devotional</span>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+      // Show popup every 10 seconds, always above sticky button
+      function showDevotionalPopup() {
+        var popup = document.getElementById('devotionalPopup');
+        popup.style.display = 'block';
+      }
+      function hideDevotionalPopup() {
+        var popup = document.getElementById('devotionalPopup');
+        popup.style.display = 'none';
+      }
+      window.addEventListener('DOMContentLoaded', function() {
+        setInterval(function() {
+          showDevotionalPopup();
+        }, 10000);
+      });
+      document.querySelector('.devotional-close').onclick = hideDevotionalPopup;
+      document.querySelector('.devotional-popup-text').onclick = function() {
+        window.location.href = 'devotionals.html';
+      };
+    </script>
+</body>
+</html>
